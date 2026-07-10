@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marketplace de Insumos Biológicos e Tecnológicos</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Caixa de acessibilidade flutuante -->
+    <div class="accessibility-box" id="accessibilityBox">
+        <h2>Acessibilidade</h2>
+        <button id="increaseFont">Aumentar Fonte</button>
+        <button id="decreaseFont">Diminuir Fonte</button>
+        <button id="toggleDarkMode">Modo Escuro/Claro</button>
+        <button id="readText">Ler Texto Principal</button>
+        <button id="stopReading">Parar Leitura</button>
+    </div>
+
+    <!-- Header Hero -->
+    <header class="hero-section">
+        <div class="container">
+            <h1>Tecnologia agrícola reforça papel do Brasil</h1>
+            <p class="subtitle">Inovação, sustentabilidade e inteligência artificial no campo brasileiro</p>
+            <a href="#conteudo" class="btn-primary">Saiba Mais</a>
+        </div>
+    </header>
+
+    <!-- Seção de Conteúdo -->
+    <main id="conteudo" class="content-section">
+        <!-- Bloco 1 -->
+        <section class="content-block">
+            <div class="card">
+                <div class="imagem">
+                    <img src="Foto1.png" alt="Tecnologia agrícola com microrganismos" />
+                </div>
+                <h2>Inovação na Agricultura Sustentável</h2>
+                <p>
+                    O avanço de tecnologias baseadas no uso de microrganismos mostra como o Brasil pode reduzir a dependência de fertilizantes químicos, promovendo <strong>produtividade</strong>, <strong>sustentabilidade</strong> e <strong>redução de custos</strong>.
+                </p>
+            </div>
+        </section>
+        <!-- Bloco 2 -->
+        <section class="content-block">
+            <div class="card">
+                <div class="imagem">
+                    <img src="Foto2.png" alt="Drones na agricultura" />
+                </div>
+                <h2>Transformação Digital com IA</h2>
+                <p>
+                    Sensores, drones e sistemas de inteligência artificial possibilitam monitoramento preciso, previsão de riscos e automação de tarefas, garantindo maior eficiência e qualidade dos produtos agrícolas.
+                </p>
+            </div>
+        </section>
+        <!-- Bloco 3 -->
+        <section class="content-block">
+            <div class="card">
+                <div class="imagem">
+                    <img src="Foto3.png" alt="Agricultores usando tecnologia" />
+                </div>
+                <h2>Benefícios da IA no Campo</h2>
+                <ul>
+                    <li><strong>Otimização de recursos</strong> com irrigação inteligente</li>
+                    <li><strong>Monitoramento de culturas</strong> com drones e sensores</li>
+                    <li><strong>Previsibilidade</strong> de riscos climáticos</li>
+                    <li><strong>Automação</strong> de máquinas agrícolas</li>
+                    <li><strong>Qualidade dos produtos</strong> e rastreabilidade</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Referências: <a href="https://www.bemagro.com/beneficios-inteligencia-artificial-no-campo/" target="_blank">BemAgro</a> | <a href="https://www.agrolink.com.br/noticias/o-campo-conectado--como-a-ia-vem-transformando-o-agro_514351.html" target="_blank">AgroLink</a></p>
+            <p>AgroFuturo 2026 ° Conectando a inteligência tecnologia à terra de forma sustentável</p>
+        </div>
+        <!-- Área de inscrição -->
+        <aside class="inscricao-box">
+            <h3>Venha conhecer melhor como a IA pode ser uma aliada do Campo</h3>
+            <p>Inscreva-se no nosso seminário on-line.</p>
+            <form id="inscricaoForm" aria-label="Formulário de inscrição">
+                <input type="text" placeholder="Nome" aria-label="Nome" required />
+                <input type="email" placeholder="E-mail" aria-label="E-mail" required />
+                <input type="text" placeholder="Cidade" aria-label="Cidade" required />
+                <input type="text" placeholder="Estado" aria-label="Estado" required />
+                <input type="text" placeholder="País" aria-label="País" required />
+                <button type="submit">Inscrever-se</button>
+            </form>
+        </aside>
+        <!-- Área de comentários -->
+        <section class="comentarios-section">
+            <h3>Deixe seu comentário</h3>
+            <textarea id="comentario" rows="4" placeholder="Seu comentário..."></textarea>
+            <button id="enviarComentario">Enviar</button>
+        </section>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
